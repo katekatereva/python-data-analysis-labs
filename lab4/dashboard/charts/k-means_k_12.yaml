@@ -1,0 +1,51 @@
+slice_name: "k-means \xB7 \u0438\u043D\u0435\u0440\u0446\u0438\u044F \u043F\u043E\
+  \ k"
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 4__table
+  viz_type: echarts_timeseries_bar
+  dashboards:
+  - 1
+  adhoc_filters:
+  - expressionType: SQL
+    sqlExpression: method = 'k-means'
+    clause: WHERE
+    operator: null
+    subject: null
+    comparator: null
+  annotation_layers: []
+  color_scheme: supersetColors
+  extra_form_data: {}
+  row_limit: 12000
+  order_desc: true
+  x_axis: n
+  metrics:
+  - expressionType: SQL
+    sqlExpression: MAX(inertia)
+    hasCustomLabel: true
+    label: "\u0418\u043D\u0435\u0440\u0446\u0438\u044F"
+    optionName: metric_1926005507899568489
+    column: null
+    aggregate: null
+  groupby: []
+  orientation: vertical
+  show_legend: false
+  show_value: false
+  rich_tooltip: true
+  only_total: false
+  truncateYAxis: false
+  x_axis_sort: name
+  x_axis_sort_asc: true
+  x_axis_label_rotation: 0
+  y_axis_format: ',.0f'
+  x_axis_time_format: smart_date
+  legendOrientation: top
+  legendType: scroll
+query_context: null
+cache_timeout: null
+uuid: 6f3f1390-3e10-4e05-839d-ce4530113e37
+version: 1.0.0
+dataset_uuid: 1001f056-c370-4d28-b6ea-c585697d49ad

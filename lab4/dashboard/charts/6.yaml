@@ -1,0 +1,65 @@
+slice_name: "\u041A\u0430\u0440\u0442\u0430 \u043E\u0442\u0432\u0435\u0442\u043E\u0432\
+  \ \xB7 \u0440\u0430\u0437\u043C\u0435\u0440 \u0442\u043E\u0447\u043A\u0438 \u043F\
+  \u043E \u0447\u0438\u0441\u043B\u0443 \u0430\u043D\u043A\u0435\u0442"
+description: null
+certified_by: null
+certification_details: null
+viz_type: bubble_v2
+params:
+  datasource: 1__table
+  viz_type: bubble_v2
+  dashboards:
+  - 1
+  adhoc_filters: []
+  annotation_layers: []
+  color_scheme: supersetColors
+  extra_form_data: {}
+  row_limit: 12000
+  order_desc: true
+  entity: profile
+  series: segment
+  x:
+    expressionType: SQL
+    sqlExpression: AVG(pc1)
+    hasCustomLabel: true
+    label: "PC1 \xB7 49,9%"
+    optionName: metric_1462992943135574193
+    column: null
+    aggregate: null
+  y:
+    expressionType: SQL
+    sqlExpression: AVG(pc3)
+    hasCustomLabel: true
+    label: "PC3 \xB7 15,1%"
+    optionName: metric_6996658658148058768
+    column: null
+    aggregate: null
+  size: count
+  show_legend: false
+  legendOrientation: top
+  legendType: scroll
+  opacity: 0.72
+  max_bubble_size: '20'
+  x_axis_bounds:
+  - -5
+  - 4
+  y_axis_bounds:
+  - -4
+  - 4
+  x_axis_label: "PC1 \xB7 49,9%"
+  y_axis_label: "PC3 \xB7 15,1%"
+  legendSort: asc
+  xAxisFormat: .1f
+  y_axis_format: .1f
+  tooltipSizeFormat: ',d'
+  truncateXAxis: true
+  truncateYAxis: true
+  x_axis_title: "PC1 \xB7 49,9%"
+  y_axis_title: "PC3 \xB7 15,1%"
+  x_axis_title_margin: 25
+  y_axis_title_margin: 38
+query_context: null
+cache_timeout: null
+uuid: e8beedf5-0c2d-4f07-b0a5-b04cb57995df
+version: 1.0.0
+dataset_uuid: 45f42567-872b-46a5-a7ab-c19af48ef4d9

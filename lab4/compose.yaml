@@ -1,0 +1,98 @@
+name: ledentsy-bi
+services:
+  superset:
+    image: ${SUPERSET_IMAGE:-apache/superset@sha256:16b50bbef6648912a79e3293d418fefa743ce555d36c5af6b85d859119ed7f88}
+    init: true
+    ports:
+      - "127.0.0.1:${LAB4_PORT:-18404}:8088"
+    environment:
+      SUPERSET_CONFIG_PATH: /app/superset_home/superset_config.py
+    volumes:
+      - lab4_data:/app/superset_home
+      - type: bind
+        source: ./dashboard
+        target: /app/dashboard
+        read_only: true
+        bind:
+          create_host_path: false
+    entrypoint: ["/bin/sh", "-eu", "-c"]
+    command:
+      - |
+        umask 077
+        cd /app/superset_home
+        test -s /app/dashboard/metadata.yaml
+        python - <<'PY_EXPORT'
+        from pathlib import Path
+        from zipfile import ZipFile, ZIP_DEFLATED
+        source = Path('/app/dashboard')
+        with ZipFile('/tmp/dashboard.zip', 'w', compression=ZIP_DEFLATED) as archive:
+            for path in sorted(source.rglob('*.yaml')):
+                archive.write(path, Path('dashboard_export') / path.relative_to(source))
+        PY_EXPORT
+        if [ ! -s .secret ]; then
+          python -c "import secrets; print(secrets.token_hex(48))" > .secret
+        fi
+        cat > superset_config.py <<'PY'
+        from pathlib import Path
+        SECRET_KEY = Path('/app/superset_home/.secret').read_text().strip()
+        SQLALCHEMY_EXAMPLES_URI = 'sqlite:////app/superset_home/examples.db'
+        PUBLIC_ROLE_LIKE = 'Public'
+        BABEL_DEFAULT_LOCALE = 'ru'
+        LANGUAGES = {'ru': {'flag': 'ru', 'name': 'Русский'}, 'en': {'flag': 'us', 'name': 'English'}}
+        WEBSERVER_TIMEOUT = 100
+        LOG_LEVEL = 'WARNING'
+        SUPERSET_LOG_LEVEL = 'WARNING'
+        PY
+        if [ ! -f .lab4_ready ]; then
+          superset db upgrade
+          if [ ! -s .admin ]; then
+            python -c "import secrets; print(secrets.token_urlsafe(24))" > .admin
+          fi
+          superset fab create-admin --username lab4 --firstname Lab --lastname Dashboard --email lab4@localhost.invalid --password "$$(cat .admin)"
+          superset init
+          python - <<'PY'
+        from flask import g
+        from superset.app import create_app
+        with create_app().test_request_context():
+            from superset import db, security_manager
+            from superset.utils.database import get_example_database
+            g.user = security_manager.find_user(username='lab4')
+            get_example_database()
+            db.session.commit()
+        PY
+          superset import-dashboards -p /tmp/dashboard.zip -u lab4
+          python - <<'PY'
+        from flask import g
+        from superset.app import create_app
+        with create_app().test_request_context():
+            from superset import db, security_manager
+            from superset.connectors.sqla.models import SqlaTable
+            from superset.models.dashboard import Dashboard
+            from superset.utils.database import get_example_database
+            g.user = security_manager.find_user(username='lab4')
+            dashboard = db.session.query(Dashboard).filter_by(slug='ledentsy').one()
+            database = get_example_database()
+            public = security_manager.find_role('Public')
+            for name in ('ledentsy_answers', 'ledentsy_features', 'ledentsy_compare', 'ledentsy_tune'):
+                table = db.session.query(SqlaTable).filter_by(database_id=database.id, table_name=name).one()
+                perm = security_manager.find_permission_view_menu('datasource_access', table.get_perm())
+                if perm is None:
+                    security_manager.add_permission_view_menu('datasource_access', table.get_perm())
+                    perm = security_manager.find_permission_view_menu('datasource_access', table.get_perm())
+                if perm is None:
+                    raise RuntimeError(f'Нет права просмотра к набору {name}')
+                security_manager.add_permission_role(public, perm)
+            dashboard.published = True
+            db.session.commit()
+        PY
+          touch .lab4_ready
+        fi
+        exec gunicorn --bind 0.0.0.0:8088 -w 2 --threads 4 --timeout 120 "superset.app:create_app()"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8088/health', timeout=3).close()"]
+      start_period: 120s
+      interval: 15s
+      timeout: 5s
+      retries: 5
+volumes:
+  lab4_data: {}

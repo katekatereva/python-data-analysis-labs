@@ -1,0 +1,45 @@
+slice_name: "\u0410\u043D\u043A\u0435\u0442\u044B \xB7 \u0438\u0441\u0445\u043E\u0434\
+  \u043D\u044B\u0435 \u043E\u0446\u0435\u043D\u043A\u0438"
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 1__table
+  viz_type: table
+  dashboards:
+  - 1
+  adhoc_filters: []
+  annotation_layers: []
+  color_scheme: supersetColors
+  extra_form_data: {}
+  row_limit: 12000
+  order_desc: true
+  query_mode: raw
+  all_columns:
+  - id
+  - segment
+  - stage
+  - v1
+  - v2
+  - v3
+  - v4
+  - v5
+  - v6
+  - v7
+  - v8
+  - v9
+  - v10
+  - v11
+  order_by_cols:
+  - '["id", true]'
+  page_length: 10
+  include_search: true
+  show_cell_bars: false
+  column_config: {}
+  allow_rearrange_columns: false
+query_context: null
+cache_timeout: null
+uuid: c67d4d03-5c2c-4344-b08a-edd02c8d9aec
+version: 1.0.0
+dataset_uuid: 45f42567-872b-46a5-a7ab-c19af48ef4d9

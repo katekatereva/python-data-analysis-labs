@@ -1,0 +1,49 @@
+slice_name: "\u041A\u0430\u043A\u0438\u0435 \u0430\u043D\u043A\u0435\u0442\u044B DBSCAN\
+  \ \u043E\u0442\u043D\u0451\u0441 \u043A \u0448\u0443\u043C\u0443"
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 1__table
+  viz_type: table
+  dashboards:
+  - 1
+  adhoc_filters:
+  - expressionType: SQL
+    sqlExpression: method = 'DBSCAN' AND noise = 1
+    clause: WHERE
+    operator: null
+    subject: null
+    comparator: null
+  annotation_layers: []
+  color_scheme: supersetColors
+  extra_form_data: {}
+  row_limit: 12000
+  order_desc: true
+  query_mode: raw
+  all_columns:
+  - id
+  - v1
+  - v2
+  - v3
+  - v4
+  - v5
+  - v6
+  - v7
+  - v8
+  - v9
+  - v10
+  - v11
+  order_by_cols:
+  - '["id", true]'
+  page_length: 0
+  include_search: false
+  show_cell_bars: false
+  column_config: {}
+  allow_rearrange_columns: false
+query_context: null
+cache_timeout: null
+uuid: d2d6d519-9943-45fe-95c1-99d369adc12e
+version: 1.0.0
+dataset_uuid: 45f42567-872b-46a5-a7ab-c19af48ef4d9

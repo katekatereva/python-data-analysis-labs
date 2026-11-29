@@ -1,0 +1,313 @@
+table_name: ledentsy_tune
+main_dttm_col: null
+currency_code_column: null
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: null
+sql: "WITH results AS (\n  SELECT '\u0423\u043E\u0440\u0434' AS method, 2 AS n, NULL\
+  \ AS eps, NULL AS m, 0.45507518357281085 AS sil, 0.9304863815587909 AS db, 246.33410420726392\
+  \ AS ch, 0 AS noise, 108 AS min_size, NULL AS inertia, 8.263928294514272 AS gap,\
+  \ 43.441618782271924 AS low_h, 51.705547076786196 AS high_h, '\u041D\u0435\u0442\
+  ' AS choice, 1 AS ordinal, 'k = 2' AS variant\n  UNION ALL VALUES\n  ('\u0423\u043E\
+  \u0440\u0434',3,NULL,NULL,0.6140462306588758,0.7838326710252047,434.177809967424,0,108,NULL,13.223328568503227,30.218290213768697,43.441618782271924,'\u041D\
+  \u0435\u0442',2,'k = 3'),\n  ('\u0423\u043E\u0440\u0434',4,NULL,NULL,0.7265095702205504,0.4329294967372971,720.1028769974249,0,59,NULL,17.188154390370418,13.030135823398279,30.218290213768697,'\u0414\
+  \u0430',3,'k = 4'),\n  ('\u0423\u043E\u0440\u0434',5,NULL,NULL,0.6981353984794674,0.696130726084938,694.4928871790231,0,49,NULL,2.81370248274159,10.216433340656689,13.030135823398279,'\u041D\
+  \u0435\u0442',4,'k = 5'),\n  ('\u0423\u043E\u0440\u0434',6,NULL,NULL,0.7291329942601307,0.7095863698749479,667.094259113877,0,20,NULL,1.7244066972554997,8.49202664340119,10.216433340656689,'\u041D\
+  \u0435\u0442',5,'k = 6'),\n  ('\u0423\u043E\u0440\u0434',7,NULL,NULL,0.7309296588207308,0.6903655897433723,642.1288187270486,0,15,NULL,1.3052331998688098,7.1867934435323795,8.49202664340119,'\u041D\
+  \u0435\u0442',6,'k = 7'),\n  ('\u0423\u043E\u0440\u0434',8,NULL,NULL,0.7439068610184306,0.5936611199946819,617.3762544493868,0,4,NULL,0.008514014570751627,7.178279428961628,7.1867934435323795,'\u041D\
+  \u0435\u0442',7,'k = 8'),\n  ('\u0423\u043E\u0440\u0434',9,NULL,NULL,0.6451096017478025,0.7611831085200453,613.838157629959,0,4,NULL,0.6267851015521968,6.551494327409431,7.178279428961628,'\u041D\
+  \u0435\u0442',8,'k = 9'),\n  ('\u0423\u043E\u0440\u0434',10,NULL,NULL,0.6588886007974095,0.7800590603099018,614.3678054955967,0,4,NULL,0.5722163008239827,5.979278026585448,6.551494327409431,'\u041D\
+  \u0435\u0442',9,'k = 10'),\n  ('k-means',1,NULL,NULL,NULL,NULL,NULL,0,338,3160.0355029585794,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',1,'k = 1'),\n  ('k-means',2,NULL,NULL,0.45507518357281085,0.9304863815587909,246.33410420726392,0,108,1823.3037037037038,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',2,'k = 2'),\n  ('k-means',3,NULL,NULL,0.6140462306588758,0.7838326710252043,434.1778099674241,0,108,879.7165824915825,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',3,'k = 3'),\n  ('k-means',4,NULL,NULL,0.7265095702205504,0.4329294967372971,720.102876997425,0,59,423.14405076980785,NULL,NULL,NULL,'\u0414\
+  \u0430',4,'k = 4'),\n  ('k-means',5,NULL,NULL,0.7024460026693321,0.6335416181109939,723.11490574661,0,42,326.24554187129905,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',5,'k = 5'),\n  ('k-means',6,NULL,NULL,0.7239198713329787,0.6317640521841232,665.7605091135543,0,16,286.58518833594553,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',6,'k = 6'),\n  ('k-means',7,NULL,NULL,0.7256748094019845,0.6236607460083795,640.6784041444029,0,15,250.52793007982763,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',7,'k = 7'),\n  ('k-means',8,NULL,NULL,0.6342775508907043,0.8488741794085889,623.2633747584423,0,15,222.2131823862067,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',8,'k = 8'),\n  ('k-means',9,NULL,NULL,0.6578211630152689,0.699457335770144,621.838988637238,0,4,196.02340743470074,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',9,'k = 9'),\n  ('k-means',10,NULL,NULL,0.6698951180150443,0.8024391816786659,624.3662366094815,0,4,174.27947463919372,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',10,'k = 10'),\n  ('DBSCAN',11,0.9,8,1.0,0.0,NULL,76,9,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',1,'\u03B5 = 0,9 \xB7 m = 8'),\n  ('DBSCAN',8,1.1,8,0.8960817789230826,0.18625445438678478,1434.8640324519233,50,9,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',2,'\u03B5 = 1,1 \xB7 m = 8'),\n  ('DBSCAN',7,1.5,8,0.8115717571025717,0.4102869713739696,1048.2117723378715,29,15,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',3,'\u03B5 = 1,5 \xB7 m = 8'),\n  ('DBSCAN',4,1.8,8,0.7450462652437209,0.40763840022813014,789.8609122271582,10,57,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',4,'\u03B5 = 1,8 \xB7 m = 8'),\n  ('DBSCAN',3,2.0,8,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',5,'\u03B5 = 2,0 \xB7 m = 8'),\n  ('DBSCAN',3,2.3,8,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',6,'\u03B5 = 2,3 \xB7 m = 8'),\n  ('DBSCAN',2,2.5,8,0.4576561774347911,0.9152983007758049,243.21528322914426,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',7,'\u03B5 = 2,5 \xB7 m = 8'),\n  ('DBSCAN',2,2.7,8,0.45507518357281085,0.9304863815587909,246.33410420726392,0,108,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',8,'\u03B5 = 2,7 \xB7 m = 8'),\n  ('DBSCAN',9,0.9,10,1.0,0.0,NULL,94,10,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',9,'\u03B5 = 0,9 \xB7 m = 10'),\n  ('DBSCAN',7,1.1,10,0.9082822747295283,0.18477805146015464,1607.7721336769102,59,10,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',10,'\u03B5 = 1,1 \xB7 m = 10'),\n  ('DBSCAN',7,1.5,10,0.8115717571025717,0.4102869713739696,1048.2117723378715,29,15,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',11,'\u03B5 = 1,5 \xB7 m = 10'),\n  ('DBSCAN',4,1.8,10,0.7450462652437209,0.40763840022813014,789.8609122271582,10,57,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',12,'\u03B5 = 1,8 \xB7 m = 10'),\n  ('DBSCAN',3,2.0,10,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',13,'\u03B5 = 2,0 \xB7 m = 10'),\n  ('DBSCAN',3,2.3,10,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',14,'\u03B5 = 2,3 \xB7 m = 10'),\n  ('DBSCAN',2,2.5,10,0.4576561774347911,0.9152983007758049,243.21528322914426,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',15,'\u03B5 = 2,5 \xB7 m = 10'),\n  ('DBSCAN',2,2.7,10,0.45507518357281085,0.9304863815587909,246.33410420726392,0,108,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',16,'\u03B5 = 2,7 \xB7 m = 10'),\n  ('DBSCAN',6,0.9,12,1.0,0.0,NULL,124,12,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',17,'\u03B5 = 0,9 \xB7 m = 12'),\n  ('DBSCAN',6,1.1,12,0.9048726938644549,0.19741326072372467,1695.4940647615538,69,15,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',18,'\u03B5 = 1,1 \xB7 m = 12'),\n  ('DBSCAN',7,1.5,12,0.8115717571025717,0.4102869713739696,1048.2117723378715,29,15,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',19,'\u03B5 = 1,5 \xB7 m = 12'),\n  ('DBSCAN',4,1.8,12,0.7450462652437209,0.40763840022813014,789.8609122271582,10,57,NULL,NULL,NULL,NULL,'\u0414\
+  \u0430',20,'\u03B5 = 1,8 \xB7 m = 12'),\n  ('DBSCAN',3,2.0,12,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',21,'\u03B5 = 2,0 \xB7 m = 12'),\n  ('DBSCAN',3,2.3,12,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',22,'\u03B5 = 2,3 \xB7 m = 12'),\n  ('DBSCAN',2,2.5,12,0.4576561774347911,0.9152983007758049,243.21528322914426,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',23,'\u03B5 = 2,5 \xB7 m = 12'),\n  ('DBSCAN',2,2.7,12,0.45507518357281085,0.9304863815587909,246.33410420726392,0,108,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',24,'\u03B5 = 2,7 \xB7 m = 12'),\n  ('DBSCAN',5,0.9,15,1.0,0.0,NULL,136,15,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',25,'\u03B5 = 0,9 \xB7 m = 15'),\n  ('DBSCAN',6,1.1,15,0.9048726938644549,0.19741326072372467,1695.4940647615538,69,15,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',26,'\u03B5 = 1,1 \xB7 m = 15'),\n  ('DBSCAN',6,1.5,15,0.8252084951876181,0.32556422689868214,1169.6352487120562,44,15,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',27,'\u03B5 = 1,5 \xB7 m = 15'),\n  ('DBSCAN',4,1.8,15,0.7450462652437209,0.40763840022813014,789.8609122271582,10,57,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',28,'\u03B5 = 1,8 \xB7 m = 15'),\n  ('DBSCAN',3,2.0,15,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',29,'\u03B5 = 2,0 \xB7 m = 15'),\n  ('DBSCAN',3,2.3,15,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',30,'\u03B5 = 2,3 \xB7 m = 15'),\n  ('DBSCAN',2,2.5,15,0.4576561774347911,0.9152983007758049,243.21528322914426,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',31,'\u03B5 = 2,5 \xB7 m = 15'),\n  ('DBSCAN',2,2.7,15,0.45507518357281085,0.9304863815587909,246.33410420726392,0,108,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',32,'\u03B5 = 2,7 \xB7 m = 15'),\n  ('DBSCAN',4,0.9,18,1.0,0.0,NULL,151,37,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',33,'\u03B5 = 0,9 \xB7 m = 18'),\n  ('DBSCAN',4,1.1,18,0.9113415626576001,0.1554226780937457,2150.0391040878494,100,37,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',34,'\u03B5 = 1,1 \xB7 m = 18'),\n  ('DBSCAN',4,1.5,18,0.8537906638732708,0.2450294781115599,1447.9727284347211,75,46,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',35,'\u03B5 = 1,5 \xB7 m = 18'),\n  ('DBSCAN',4,1.8,18,0.7480150955036291,0.4019016758605526,799.9401587082072,12,57,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',36,'\u03B5 = 1,8 \xB7 m = 18'),\n  ('DBSCAN',3,2.0,18,0.6217553798365179,0.7741748679387387,440.2451778720268,5,103,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',37,'\u03B5 = 2,0 \xB7 m = 18'),\n  ('DBSCAN',3,2.3,18,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',38,'\u03B5 = 2,3 \xB7 m = 18'),\n  ('DBSCAN',2,2.5,18,0.4576561774347911,0.9152983007758049,243.21528322914426,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',39,'\u03B5 = 2,5 \xB7 m = 18'),\n  ('DBSCAN',2,2.7,18,0.45507518357281085,0.9304863815587909,246.33410420726392,0,108,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',40,'\u03B5 = 2,7 \xB7 m = 18'),\n  ('DBSCAN',4,0.9,22,1.0,0.0,NULL,151,37,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',41,'\u03B5 = 0,9 \xB7 m = 22'),\n  ('DBSCAN',4,1.1,22,0.9113415626576001,0.1554226780937457,2150.0391040878494,100,37,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',42,'\u03B5 = 1,1 \xB7 m = 22'),\n  ('DBSCAN',4,1.5,22,0.8537906638732708,0.2450294781115599,1447.9727284347211,75,46,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',43,'\u03B5 = 1,5 \xB7 m = 22'),\n  ('DBSCAN',4,1.8,22,0.7492803151064291,0.3993260284889179,804.5912247365408,13,57,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',44,'\u03B5 = 1,8 \xB7 m = 22'),\n  ('DBSCAN',3,2.0,22,0.6217553798365179,0.7741748679387387,440.2451778720268,5,103,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',45,'\u03B5 = 2,0 \xB7 m = 22'),\n  ('DBSCAN',3,2.3,22,0.6200976627239576,0.7777604983918581,439.505620194905,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',46,'\u03B5 = 2,3 \xB7 m = 22'),\n  ('DBSCAN',2,2.5,22,0.4576561774347911,0.9152983007758049,243.21528322914426,4,104,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',47,'\u03B5 = 2,5 \xB7 m = 22'),\n  ('DBSCAN',2,2.7,22,0.45507518357281085,0.9304863815587909,246.33410420726392,0,108,NULL,NULL,NULL,NULL,'\u041D\
+  \u0435\u0442',48,'\u03B5 = 2,7 \xB7 m = 22')\n)\nSELECT method, n, eps, m, sil,\
+  \ db, ch, noise, min_size, inertia, gap, low_h, high_h, choice, ordinal, variant\n\
+  FROM results"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 1001f056-c370-4d28-b6ea-c585697d49ad
+metrics:
+- metric_name: count
+  verbose_name: "\u0410\u043D\u043A\u0435\u0442"
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+columns:
+- column_name: min_size
+  verbose_name: "\u041C\u0438\u043D. \u0440\u0430\u0437\u043C\u0435\u0440"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: db
+  verbose_name: "DB \u2193"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: ch
+  verbose_name: "CH \u2191"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: sil
+  verbose_name: "Silhouette \u2191"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: high_h
+  verbose_name: "\u0412\u0435\u0440\u0445"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: low_h
+  verbose_name: "\u041D\u0438\u0437"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: inertia
+  verbose_name: "\u0418\u043D\u0435\u0440\u0446\u0438\u044F"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: gap
+  verbose_name: "\u0421\u043A\u0430\u0447\u043E\u043A"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: eps
+  verbose_name: "\u03B5"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: m
+  verbose_name: min_samples
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: ordinal
+  verbose_name: "\u041F\u043E\u0440\u044F\u0434\u043E\u043A"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: noise
+  verbose_name: "\u0428\u0443\u043C"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: n
+  verbose_name: "\u0413\u0440\u0443\u043F\u043F"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: variant
+  verbose_name: "\u041F\u0430\u0440\u0430\u043C\u0435\u0442\u0440\u044B"
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: choice
+  verbose_name: "\u0412\u044B\u0431\u0440\u0430\u043D"
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: method
+  verbose_name: "\u041C\u0435\u0442\u043E\u0434"
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

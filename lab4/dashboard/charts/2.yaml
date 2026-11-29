@@ -1,0 +1,32 @@
+slice_name: "\u0413\u0440\u0443\u043F\u043F"
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 1__table
+  viz_type: big_number_total
+  dashboards:
+  - 1
+  adhoc_filters: []
+  annotation_layers: []
+  color_scheme: supersetColors
+  extra_form_data: {}
+  row_limit: 12000
+  order_desc: true
+  metric:
+    expressionType: SQL
+    sqlExpression: COUNT(DISTINCT CASE WHEN noise=0 THEN segment END)
+    hasCustomLabel: true
+    label: "\u0413\u0440\u0443\u043F\u043F"
+    optionName: metric_2004106543595287680
+    column: null
+    aggregate: null
+  header_font_size: 0.55
+  subheader_font_size: 0.14
+  y_axis_format: ',d'
+query_context: null
+cache_timeout: null
+uuid: e49a2e97-d215-45a1-b090-6f4b5d880349
+version: 1.0.0
+dataset_uuid: 45f42567-872b-46a5-a7ab-c19af48ef4d9

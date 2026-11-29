@@ -1,0 +1,211 @@
+table_name: ledentsy_compare
+main_dttm_col: null
+currency_code_column: null
+description: null
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: null
+sql: "WITH results AS (\n  SELECT '\u0412\u0441\u0435 \u0430\u043D\u043A\u0435\u0442\
+  \u044B' AS sample, '\u0423\u043E\u0440\u0434' AS method, 4 AS n_groups, 338 AS covered,\
+  \ 110 AS g1, 108 AS g2, 61 AS g3, 59 AS g4, 0 AS noise, 0.0 AS noise_pct, 0.7265095702205504\
+  \ AS sil, 0.4329294967372971 AS db, 720.1028769974249 AS ch\n  UNION ALL VALUES\n\
+  \  ('\u0412\u0441\u0435 \u0430\u043D\u043A\u0435\u0442\u044B','k-means',4,338,110,108,61,59,0,0.0,0.7265095702205504,0.4329294967372971,720.1028769974249),\n\
+  \  ('\u0412\u0441\u0435 \u0430\u043D\u043A\u0435\u0442\u044B','DBSCAN',4,328,110,100,61,57,10,2.9585798816568047,0.7450462652437209,0.40763840022813014,789.8609122271582),\n\
+  \  ('\u041E\u0431\u0449\u0438\u0435 328','\u0423\u043E\u0440\u0434',4,328,110,100,61,57,0,0.0,0.7450462652437209,0.40763840022813014,789.8609122271582),\n\
+  \  ('\u041E\u0431\u0449\u0438\u0435 328','k-means',4,328,110,100,61,57,0,0.0,0.7450462652437209,0.40763840022813014,789.8609122271582),\n\
+  \  ('\u041E\u0431\u0449\u0438\u0435 328','DBSCAN',4,328,110,100,61,57,0,0.0,0.7450462652437209,0.40763840022813014,789.8609122271582)\n\
+  )\nSELECT sample, method, n_groups, covered, g1, g2, g3, g4, noise, noise_pct, sil,\
+  \ db, ch\nFROM results"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 15be2c2c-443e-43a8-ae1c-a998d1ec8cd8
+metrics:
+- metric_name: count
+  verbose_name: "\u0410\u043D\u043A\u0435\u0442"
+  metric_type: count
+  expression: COUNT(*)
+  description: null
+  d3format: null
+  currency: null
+  extra: null
+  warning_text: null
+columns:
+- column_name: noise_pct
+  verbose_name: "\u0428\u0443\u043C, %"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: g1
+  verbose_name: "\u0413\u0440. 1"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: g2
+  verbose_name: "\u0413\u0440. 2"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: g3
+  verbose_name: "\u0413\u0440. 3"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: g4
+  verbose_name: "\u0413\u0440. 4"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: db
+  verbose_name: "DB \u2193"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: ch
+  verbose_name: "CH \u2191"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: sil
+  verbose_name: "Silhouette \u2191"
+  is_dttm: false
+  is_active: true
+  type: FLOAT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: covered
+  verbose_name: "\u0412 \u0433\u0440\u0443\u043F\u043F\u0430\u0445"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: n_groups
+  verbose_name: "\u0413\u0440\u0443\u043F\u043F"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: noise
+  verbose_name: "\u0428\u0443\u043C"
+  is_dttm: false
+  is_active: true
+  type: INTEGER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: sample
+  verbose_name: "\u0412\u044B\u0431\u043E\u0440\u043A\u0430"
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+- column_name: method
+  verbose_name: "\u041C\u0435\u0442\u043E\u0434"
+  is_dttm: false
+  is_active: true
+  type: TEXT
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: null
+  description: null
+  python_date_format: null
+  datetime_format: null
+  extra: null
+version: 1.0.0
+database_uuid: a2dc77af-e654-49bb-b321-40f6b559a1ee

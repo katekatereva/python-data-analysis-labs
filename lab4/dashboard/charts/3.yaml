@@ -1,0 +1,32 @@
+slice_name: "\u041F\u0440\u043E\u0444\u0438\u043B\u0435\u0439"
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 1__table
+  viz_type: big_number_total
+  dashboards:
+  - 1
+  adhoc_filters: []
+  annotation_layers: []
+  color_scheme: supersetColors
+  extra_form_data: {}
+  row_limit: 12000
+  order_desc: true
+  metric:
+    expressionType: SQL
+    sqlExpression: COUNT(DISTINCT profile)
+    hasCustomLabel: true
+    label: "\u041F\u0440\u043E\u0444\u0438\u043B\u0435\u0439"
+    optionName: metric_8187916490042803869
+    column: null
+    aggregate: null
+  header_font_size: 0.55
+  subheader_font_size: 0.14
+  y_axis_format: ',d'
+query_context: null
+cache_timeout: null
+uuid: d7d9fdc1-41c6-4a7a-8ee1-0516a68d1951
+version: 1.0.0
+dataset_uuid: 45f42567-872b-46a5-a7ab-c19af48ef4d9

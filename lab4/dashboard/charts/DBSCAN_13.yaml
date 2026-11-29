@@ -1,0 +1,51 @@
+slice_name: "DBSCAN \xB7 \u0448\u0443\u043C \u043F\u0440\u0438 \u0440\u0430\u0437\u043D\
+  \u044B\u0445 \u03B5"
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 4__table
+  viz_type: echarts_timeseries_bar
+  dashboards:
+  - 1
+  adhoc_filters:
+  - expressionType: SQL
+    sqlExpression: method = 'DBSCAN' AND m=12
+    clause: WHERE
+    operator: null
+    subject: null
+    comparator: null
+  annotation_layers: []
+  color_scheme: supersetColors
+  extra_form_data: {}
+  row_limit: 12000
+  order_desc: true
+  x_axis: eps
+  metrics:
+  - expressionType: SQL
+    sqlExpression: MAX(noise)
+    hasCustomLabel: true
+    label: "\u0412 \u0448\u0443\u043C\u0435"
+    optionName: metric_619467248369914599
+    column: null
+    aggregate: null
+  groupby: []
+  orientation: vertical
+  show_legend: false
+  show_value: true
+  rich_tooltip: true
+  only_total: false
+  truncateYAxis: false
+  x_axis_sort: name
+  x_axis_sort_asc: true
+  x_axis_label_rotation: 0
+  y_axis_format: ',d'
+  x_axis_time_format: smart_date
+  legendOrientation: top
+  legendType: scroll
+query_context: null
+cache_timeout: null
+uuid: b08994b3-b22a-4eed-ac89-9f41f0234fbc
+version: 1.0.0
+dataset_uuid: 1001f056-c370-4d28-b6ea-c585697d49ad

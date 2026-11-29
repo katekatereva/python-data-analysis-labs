@@ -1,0 +1,47 @@
+slice_name: "\u0412\u0441\u0435 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u043D\
+  \u044B\u0435 \u0432\u0430\u0440\u0438\u0430\u043D\u0442\u044B \xB7 \u0432\u044B\u0431\
+  \u0435\u0440\u0438\u0442\u0435 \u043C\u0435\u0442\u043E\u0434 \u0432 \u0444\u0438\
+  \u043B\u044C\u0442\u0440\u0435"
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 4__table
+  viz_type: table
+  dashboards:
+  - 1
+  adhoc_filters: []
+  annotation_layers: []
+  color_scheme: supersetColors
+  extra_form_data: {}
+  row_limit: 12000
+  order_desc: true
+  query_mode: raw
+  all_columns:
+  - variant
+  - n
+  - min_size
+  - noise
+  - sil
+  - db
+  - ch
+  - choice
+  order_by_cols:
+  - '["ordinal", true]'
+  page_length: 10
+  include_search: false
+  show_cell_bars: false
+  column_config:
+    sil:
+      d3NumberFormat: .3f
+    db:
+      d3NumberFormat: .3f
+    ch:
+      d3NumberFormat: .2f
+  allow_rearrange_columns: false
+query_context: null
+cache_timeout: null
+uuid: 82dc7403-e3ca-49a2-82cc-61eb35d28752
+version: 1.0.0
+dataset_uuid: 1001f056-c370-4d28-b6ea-c585697d49ad
